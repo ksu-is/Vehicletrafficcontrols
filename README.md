@@ -9,3 +9,4 @@ This repo contains code to be able to track live traffic and be able to transmit
 # •	Push notifications for delays, accidents, or traffic buildup
 # •	Integration with GPS and mapping APIs (like Google Maps or OpenStreetMap)
 # This project connects smart city technology with real-world convenience for users, helping to improve traffic flow and reduce frustration for drivers everywhere.
+
